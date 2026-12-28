@@ -29,7 +29,7 @@ const Header = () => {
                 SANGIORGI ALESSANDRO
               </span>
               <span className="text-xs font-medium tracking-widest text-primary uppercase">
-                Trasporti
+                Trasporti SRL
               </span>
             </div>
           </Link>

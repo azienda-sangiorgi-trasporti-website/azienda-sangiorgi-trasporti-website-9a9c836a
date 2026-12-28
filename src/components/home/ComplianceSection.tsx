@@ -77,7 +77,7 @@ const ComplianceSection = () => {
                 <div className="pb-6 border-b border-border">
                   <span className="text-sm text-muted-foreground">Ragione Sociale</span>
                   <p className="text-lg font-semibold text-foreground mt-1">
-                    SANGIORGI ALESSANDRO TRASPORTI
+                    SANGIORGI ALESSANDRO TRASPORTI S.R.L.
                   </p>
                 </div>
                 
@@ -110,7 +110,7 @@ const ComplianceSection = () => {
                 <div>
                   <span className="text-sm text-muted-foreground">PEC</span>
                   <p className="text-foreground mt-1 break-all">
-                    sangiorgialessandro@cert.cna.it
+                    sangiorgialessandrotrasportisrl@cert.cna.it
                   </p>
                 </div>
               </div>

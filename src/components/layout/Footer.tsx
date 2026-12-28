@@ -13,7 +13,7 @@ const Footer = () => {
                 SANGIORGI
               </span>
               <span className="block text-sm font-medium tracking-widest text-primary uppercase mt-1">
-                Alessandro Trasporti
+                Alessandro Trasporti SRL
               </span>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
@@ -78,7 +78,7 @@ const Footer = () => {
                 <Mail className="w-5 h-5 text-primary shrink-0" />
                 <div className="text-sm">
                   <span className="text-muted-foreground">PEC:</span>
-                  <p className="text-foreground break-all">sangiorgialessandro@cert.cna.it</p>
+                  <p className="text-foreground break-all">sangiorgialessandrotrasportisrl@cert.cna.it</p>
                 </div>
               </li>
               <li className="flex items-center gap-3">
@@ -99,11 +99,11 @@ const Footer = () => {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li>
                 <span className="text-foreground font-medium">Ragione Sociale:</span>
-                <p>Sangiorgi Alessandro Trasporti</p>
+                <p>Sangiorgi Alessandro Trasporti S.r.l.</p>
               </li>
               <li>
                 <span className="text-foreground font-medium">P.IVA:</span>
-                <p>02635580026</p>
+                <p>02856610023</p>
               </li>
               <li>
                 <span className="text-foreground font-medium">Iscrizioni:</span>
@@ -117,7 +117,7 @@ const Footer = () => {
         <div className="mt-16 pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Sangiorgi Alessandro Trasporti. Tutti i diritti riservati.
+              © {new Date().getFullYear()} Sangiorgi Alessandro Trasporti S.r.l. Tutti i diritti riservati.
             </p>
             <div className="flex items-center gap-6">
               <a href="https://www.iubenda.com/privacy-policy/45814139" target="_blank" rel="noopener noreferrer" title="Privacy Policy" className="iubenda-white iubenda-noiframe iubenda-embed text-sm text-muted-foreground hover:text-primary transition-colors">

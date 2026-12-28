@@ -473,7 +473,7 @@ const Contatti = () => {
                     Per comunicazioni ufficiali e richieste formali, puoi scriverci via PEC:
                   </p>
                   <code className="block text-sm text-primary break-all">
-                    sangiorgialessandro@cert.cna.it
+                    sangiorgialessandrotrasportisrl@cert.cna.it
                   </code>
                 </div>
               </motion.div>

@@ -48,7 +48,7 @@ const ChiSiamo = () => {
                   Chi <span className="text-gradient-copper">Siamo</span>
                 </h1>
                 <p className="text-xl text-muted-foreground leading-relaxed mb-6">
-                  Sangiorgi Alessandro Trasporti è un'azienda familiare con sede nel cuore del Piemonte, specializzata nel trasporto legname e merci su strada conto terzi.
+                  SangiorgiAlessandroTrasporti SRL è un'azienda familiare con sede nel cuore del Piemonte, specializzata nel trasporto legname e merci su strada conto terzi.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
                   Abbiamo costruito la nostra reputazione sulla base di valori semplici ma fondamentali: affidabilità, puntualità e rispetto degli impegni. La nostra conoscenza del territorio e l'esperienza maturata nel settore forestale ci permettono di offrire un servizio di qualità ai nostri clienti.

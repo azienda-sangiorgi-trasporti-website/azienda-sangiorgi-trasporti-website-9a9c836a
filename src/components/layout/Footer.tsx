@@ -100,10 +100,27 @@ const Footer = () => {
               <li>
                 <span className="text-foreground font-medium">Ragione Sociale:</span>
                 <p>Sangiorgi Alessandro Trasporti S.r.l.</p>
+                <p>Società a socio unico</p>
               </li>
               <li>
-                <span className="text-foreground font-medium">P.IVA:</span>
+                <span className="text-foreground font-medium">C.F. e P.IVA:</span>
                 <p>02856610023</p>
+              </li>
+              <li>
+                <span className="text-foreground font-medium">Registro Imprese:</span>
+                <p>Monte Rosa Laghi Alto Piemonte</p>
+              </li>
+              <li>
+                <span className="text-foreground font-medium">N. iscrizione:</span>
+                <p>02856610023</p>
+              </li>
+              <li>
+                <span className="text-foreground font-medium">REA:</span>
+                <p>VC - 327031</p>
+              </li>
+              <li>
+                <span className="text-foreground font-medium">Capitale sociale:</span>
+                <p>€ 2.500,00 i.v.</p>
               </li>
               <li>
                 <span className="text-foreground font-medium">Iscrizioni:</span>
